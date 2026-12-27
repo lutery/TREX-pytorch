@@ -5,6 +5,9 @@ import torch.nn.functional as F
 activation = nn.LeakyReLU
 
 class RewardNet(nn.Module):
+    '''
+    一个简单的全链接网络，根据不同的模式构建不同的输入维度
+    '''
     def __init__(self, input_dim, hidden_dim=256, num_layers=2):
         super(RewardNet, self).__init__()
         self.input_dim = input_dim
